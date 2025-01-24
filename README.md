@@ -1,11 +1,11 @@
 
-# JoinSaveSkin
+# CameraCalibration
 
-[![](https://poggit.pmmp.io/shield.state/joinskinsave)](https://poggit.pmmp.io/p/joinskinsave)
+[![](https://poggit.pmmp.io/shield.state/CameraCalibration)](https://poggit.pmmp.io/p/CameraCalibration)
 
-[![](https://poggit.pmmp.io/shield.api/joinskinsave)](https://poggit.pmmp.io/p/joinskinsave)
+[![](https://poggit.pmmp.io/shield.api/CameraCalibration)](https://poggit.pmmp.io/p/CameraCalibration)
 
-![joinskinsavesetumei](https://user-images.githubusercontent.com/43107628/116814514-508f2500-ab94-11eb-82c3-d6a7d114b016.png)
+![CameraCalibrationsetumei](https://user-images.githubusercontent.com/43107628/116814514-508f2500-ab94-11eb-82c3-d6a7d114b016.png)
 
 Select language:
 [日本語](#日本語)
@@ -29,7 +29,7 @@ php.ini
 * サーバーに参加します
 * プレイヤーのスキンデータ(png)が保存されます！
 
-`plugin_data/joinskinsave/<プレイヤー名>/<Y-m-d-H-i-s>.png`
+`plugin_data/CameraCalibration/<プレイヤー名>/<Y-m-d-H-i-s>.png`
  
 ### Author
 * tatchan
@@ -56,7 +56,7 @@ php.ini
 * Join the server
 * The player's skin data (png) will be saved!
 
-`plugin_data/joinskinsave/<player name>/<Y-m-d-H-i-s>.png`
+`plugin_data/CameraCalibration/<player name>/<Y-m-d-H-i-s>.png`
  
 ### Author
 * tatchan
